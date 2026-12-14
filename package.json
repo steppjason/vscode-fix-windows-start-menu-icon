@@ -1,5 +1,5 @@
 {
-  "name": "vscode-refresh-start-menu-icon",
+  "name": "refresh-start-menu-icon",
   "displayName": "Refresh Start Menu Icon",
   "description": "Refreshes the VS Code Start menu tile after an update so Windows does not show it blank.",
   "version": "1.0.2",
