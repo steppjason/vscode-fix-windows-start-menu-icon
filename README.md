@@ -29,4 +29,4 @@ When VS Code starts, the extension checks whether its version has changed since 
 
 ## Feedback
 
-Report problems or suggestions on [GitHub](https://github.com/steppjason/vscode-refresh-start-menu-icon/issues).
+Report problems or suggestions on [GitHub](https://github.com/steppjason/vscode-fix-windows-start-menu-icon/issues).

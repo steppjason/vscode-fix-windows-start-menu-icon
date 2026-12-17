@@ -8,12 +8,12 @@
   "icon": "images/icon.png",
   "repository": {
     "type": "git",
-    "url": "https://github.com/steppjason/vscode-refresh-start-menu-icon"
+    "url": "https://github.com/steppjason/vscode-fix-windows-start-menu-icon"
   },
   "bugs": {
-    "url": "https://github.com/steppjason/vscode-refresh-start-menu-icon/issues"
+    "url": "https://github.com/steppjason/vscode-fix-windows-start-menu-icon/issues"
   },
-  "homepage": "https://github.com/steppjason/vscode-refresh-start-menu-icon#readme",
+  "homepage": "https://github.com/steppjason/vscode-fix-windows-start-menu-icon#readme",
   "categories": [
     "Other"
   ],
