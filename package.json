@@ -1,7 +1,7 @@
 {
   "name": "fix-windows-start-menu-icon",
   "displayName": "Fix Windows Start Menu Icon",
-  "description": "Fixes the blank VSCode Windows start menu icon after an update by refreshing the icon cache.",
+  "description": "Fixes the blank VS Code Windows start menu icon after an update by refreshing the icon cache.",
   "version": "1.0.3",
   "publisher": "steppjason",
   "private": true,
