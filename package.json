@@ -1,9 +1,9 @@
 {
-  "name": "vscode-refresh-start-menu-icon",
-  "displayName": "Refresh Start Menu Icon",
+  "name": "fix-windows-start-menu-icon",
+  "displayName": "Fix Windows Start Menu Icon",
   "description": "Refreshes the VS Code Start menu tile after an update so Windows does not show it blank.",
   "version": "1.0.3",
-  "publisher": "JasonStepp",
+  "publisher": "steppjason",
   "private": true,
   "icon": "images/icon.png",
   "repository": {
@@ -36,7 +36,7 @@
   ],
   "main": "./extension.js",
   "scripts": {
-    "package": "npx --yes @vscode/vsce package --skip-license -o vscode-refresh-start-menu-icon.vsix",
-    "install-local": "code --install-extension vscode-refresh-start-menu-icon.vsix --force"
+    "package": "npx --yes @vscode/vsce package --skip-license -o fix-windows-start-menu-icon.vsix",
+    "install-local": "code --install-extension fix-windows-start-menu-icon.vsix --force"
   }
 }

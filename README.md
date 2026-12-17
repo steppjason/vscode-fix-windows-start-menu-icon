@@ -1,4 +1,4 @@
-# Refresh Start Menu Icon
+# Fix Windows Start Menu Icon
 
 Stops the VS Code tile in the Windows Start menu from going blank after VS Code updates itself.
 
